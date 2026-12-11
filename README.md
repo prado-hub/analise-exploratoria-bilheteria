@@ -2,6 +2,8 @@
 
 Análise exploratória de dados (EDA) em Python sobre os 500 filmes com maior orçamento de produção. O objetivo é entender **o que se relaciona com a receita de um filme** e **como a bilheteria se distribui entre títulos, gêneros e anos**.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/prado-hub/analise-exploratoria-bilheteria/blob/main/analise_exploratoria_bilheteria.ipynb)
+
 > 📓 Notebook: [`analise_exploratoria_bilheteria.ipynb`](analise_exploratoria_bilheteria.ipynb)
 
 ## Ferramentas
@@ -61,5 +63,5 @@ pip install -r requirements.txt
 jupyter notebook analise_exploratoria_bilheteria.ipynb
 ```
 
-O arquivo `top-500-movies.csv` não está incluído no repositório: baixe-o da fonte indicada acima e coloque-o na mesma pasta do notebook. Para rodar no Colab, basta enviar o CSV para a sessão.
+O arquivo `top-500-movies.csv` já está no repositório. Pelo botão **Open in Colab**, o notebook baixa a base automaticamente do GitHub, sem nenhuma configuração.
 
