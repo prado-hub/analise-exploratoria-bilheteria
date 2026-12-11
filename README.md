@@ -26,10 +26,9 @@ Arquivo `top-500-movies.csv`, com uma linha por filme e estas colunas:
 | `runtime` | Duração (min) |
 | `genre`, `mpaa` | Gênero e classificação indicativa |
 
-<!-- TODO: informe a fonte da base (ex.: link do Kaggle) -->
-**Fonte:** _adicionar o link da base original._
+**Fonte:** [Top 500 Movies by Production Budget](https://www.kaggle.com/datasets/mitchellharrison/top-500-movies-budget) (Kaggle, mitchellharrison), com dados coletados do site [The Numbers](https://www.the-numbers.com/movie/budgets/all). Licença CC0 (domínio público). Os valores não são corrigidos pela inflação.
 
-**Limpeza:** registros com valores nulos foram removidos (`dropna`) antes da análise.
+**Limpeza:** registros com valores nulos foram removidos (`dropna`) antes da análise, restando **474 filmes**.
 
 ## Perguntas respondidas
 
@@ -64,7 +63,3 @@ jupyter notebook analise_exploratoria_bilheteria.ipynb
 
 O arquivo `top-500-movies.csv` não está incluído no repositório: baixe-o da fonte indicada acima e coloque-o na mesma pasta do notebook. Para rodar no Colab, basta enviar o CSV para a sessão.
 
-## Autor
-
-**Artur Lima Prado**, estudante de Ciência da Computação (UFPI)
-[LinkedIn](https://www.linkedin.com/in/artur-prado-743635354/)
